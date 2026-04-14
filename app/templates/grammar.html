@@ -1,0 +1,53 @@
+{% extends "base.html" %}
+
+{% block extra_css %}
+<link rel="stylesheet" href="{{ url_for('static', filename='css/grammar.css') }}">
+{% endblock %}
+
+{% block content %}
+<div class="grammar-container">
+    <h1>Gramática Inglesa</h1>
+    
+    <div class="grammar-topics">
+        <div class="topic-card">
+            <h2>Present Simple</h2>
+            <p>Uso: hábitos, rutinas, hechos generales</p>
+            <div class="examples">
+                <p><strong>Ejemplos:</strong></p>
+                <ul>
+                    <li>I <strong>work</strong> every day</li>
+                    <li>She <strong>works</strong> from home</li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="topic-card">
+            <h2>Past Simple</h2>
+            <p>Uso: acciones completadas en el pasado</p>
+            <div class="examples">
+                <p><strong>Ejemplos:</strong></p>
+                <ul>
+                    <li>I <strong>visited</strong> London last year</li>
+                    <li>They <strong>played</strong> football yesterday</li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="topic-card">
+            <h2>Future with 'Will'</h2>
+            <p>Uso: predicciones, decisiones espontáneas</p>
+            <div class="examples">
+                <p><strong>Ejemplos:</strong></p>
+                <ul>
+                    <li>It <strong>will rain</strong> tomorrow</li>
+                    <li>I <strong>will help</strong> you</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
+
+{% block extra_js %}
+<script src="{{ url_for('static', filename='js/grammar.js') }}"></script>
+{% endblock %}

@@ -1,0 +1,27 @@
+{% extends "base.html" %}
+
+{% block extra_css %}
+<link rel="stylesheet" href="{{ url_for('static', filename='css/vocabulary.css') }}">
+{% endblock %}
+
+{% block content %}
+<div class="vocabulary-container">
+    <h1>Vocabulario</h1>
+    
+    <div class="category-tabs">
+        <button class="tab-btn active" data-category="basics">Básico</button>
+        <button class="tab-btn" data-category="family">Familia</button>
+        <button class="tab-btn" data-category="food">Comida</button>
+        <button class="tab-btn" data-category="travel">Viajes</button>
+    </div>
+
+    <div id="vocabulary-content" class="vocabulary-grid">
+        <!-- El contenido se carga con JavaScript -->
+        <div class="loading">Cargando vocabulario...</div>
+    </div>
+</div>
+{% endblock %}
+
+{% block extra_js %}
+<script src="{{ url_for('static', filename='js/vocabulary.js') }}"></script>
+{% endblock %}

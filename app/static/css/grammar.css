@@ -1,0 +1,37 @@
+.grammar-container h1 {
+    color: #2c3e50;
+    margin-bottom: 2rem;
+}
+
+.grammar-topics {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+    gap: 2rem;
+}
+
+.topic-card {
+    background: #f8f9fa;
+    border-left: 4px solid #3498db;
+    padding: 1.5rem;
+    border-radius: 5px;
+}
+
+.topic-card h2 {
+    color: #2c3e50;
+    margin-bottom: 1rem;
+}
+
+.topic-card ul {
+    margin-left: 1.5rem;
+    margin-top: 0.5rem;
+}
+
+.examples {
+    margin-top: 1rem;
+    padding-top: 1rem;
+    border-top: 1px solid #ddd;
+}
+
+.examples strong {
+    color: #3498db;
+}
