@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>English App - {{ title }}</title>
+    
+    <!-- CSS Global -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/main.css') }}">
+    
+    <!-- CSS Específico (se define en cada página) -->
+    {% block extra_css %}{% endblock %}
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="/" class="nav-brand">📚 English App</a>
+            <ul class="nav-menu">
+                <li><a href="/" class="nav-link">Inicio</a></li>
+                <li><a href="/vocabulary" class="nav-link">Vocabulario</a></li>
+                <li><a href="/grammar" class="nav-link">Gramática</a></li>
+                <li><a href="/exercises" class="nav-link">Ejercicios</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="container">
+        {% block content %}{% endblock %}
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2026 English App - Aprende inglés fácilmente</p>
+    </footer>
+
+    <!-- JavaScript Global -->
+    <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+    
+    <!-- JavaScript Específico -->
+    {% block extra_js %}{% endblock %}
+</body>
+</html>

@@ -1,0 +1,33 @@
+{% extends "base.html" %}
+
+{% block extra_css %}
+<link rel="stylesheet" href="{{ url_for('static', filename='css/main.css') }}">
+{% endblock %}
+
+{% block content %}
+<div class="hero">
+    <h1>Bienvenido a English App</h1>
+    <p>Aprende inglés de manera fácil y divertida</p>
+    <div class="features">
+        <div class="feature-card">
+            <h3>📖 Vocabulario</h3>
+            <p>Amplía tu vocabulario con palabras y frases útiles</p>
+            <a href="/vocabulary" class="btn">Explorar</a>
+        </div>
+        <div class="feature-card">
+            <h3>📝 Gramática</h3>
+            <p>Domina las reglas gramaticales del inglés</p>
+            <a href="/grammar" class="btn">Aprender</a>
+        </div>
+        <div class="feature-card">
+            <h3>✏️ Ejercicios</h3>
+            <p>Practica con ejercicios interactivos</p>
+            <a href="/exercises" class="btn">Practicar</a>
+        </div>
+    </div>
+</div>
+{% endblock %}
+
+{% block extra_js %}
+<script src="{{ url_for('static', filename='js/main.js') }}"></script>
+{% endblock %}
